@@ -3,6 +3,16 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `batch_rt_toolkit/CHANGELOG.md` hold the full detail.
 
+## 0.7.4 (8 Dec 2026)
+
+- Less scrolling: Report, Results and Skyline Link fill the window and scroll inside their parts; on Report the
+  molecule table and charts share one height, with the chart key behind a Key chip.
+- Focus mode on the Report tab: table and charts only, with an icon rail for Next steps, the batch summary, RT
+  alignment and Export.
+- Peak viewer: moving a guide onto a small top missing from a trace's peak list keeps the other injections' integration.
+- SST: S/N measured on the SST's own guide, and a saturated top with dips stays one peak; the Skyline area comparison
+  no longer stops on rows with no File Name.
+
 ## 0.7.3 (27 Nov 2026)
 
 - SST report: Summary and Trends fold away; per-injection values show on hover (Injections table removed); the peak
