@@ -3,6 +3,19 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `batch_rt_toolkit/CHANGELOG.md` hold the full detail.
 
+## 0.7.5 (10 Dec 2026)
+
+- Peak viewer: Baker PC review calls built in (agreed ranges, clusters, shoulders, first tops, longer PC tails), and the
+  guides hold up better to RT shifts between batches and changing neighbour heights; the unshifted test batch is
+  unchanged.
+- Open previous results takes today's viewer layout at once, and offers Update guides when the run's guides are from
+  older rules (hand-moved guides kept). Reset integration gains "This sample and compound only".
+- Clearer large charts: the target top is named, cluster tops get their own bands, and labels sit on the tops the
+  trace shows. The mouse wheel zooms anywhere over the chart.
+- Help > Compound references: every target with its database and literature links; the viewer shows a "Look up" line.
+- Code audit fixes: MeOH blanks never count as study injections; the app and SST tracker share one rule (cut-off peak
+  REVIEW at best, a missing area is never a pass); Skyline Data Review code removed (Skyline Data Import does it all).
+
 ## 0.7.4 (8 Dec 2026)
 
 - Less scrolling: Report, Results and Skyline Link fill the window and scroll inside their parts; on Report the
