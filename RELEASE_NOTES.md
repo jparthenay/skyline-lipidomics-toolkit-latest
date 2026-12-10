@@ -3,6 +3,13 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `batch_rt_toolkit/CHANGELOG.md` hold the full detail.
 
+## 0.7.6 (10 Dec 2026)
+
+- Open previous results no longer greys out the app: the Update guides question shows, and the viewer draws its
+  charts.
+- After Restart and install, the app starts again by itself (first seen on the update to this release).
+- The batch file list shows the .lcd files, then one "Other files: not used" group.
+
 ## 0.7.5 (10 Dec 2026)
 
 - Peak viewer: Baker PC review calls built in (agreed ranges, clusters, shoulders, first tops, longer PC tails), and the
