@@ -1,7 +1,53 @@
 # Release notes
 
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
-links here. The app's About > Version history and `batch_rt_toolkit/CHANGELOG.md` hold the full detail.
+links here. The app's About > Version history and `docs/changelog/` hold the full detail.
+
+## 0.7.11 (22 Dec 2026)
+
+- Peak labels in both methods: one line per top of a cluster, each named, with Baker's full label where it matches. "likely"
+  shows only where no single species is known. Isotopes, sodium adducts and coeluting species are named.
+- Baker method: picks that broke the elution order are corrected or called not detected, and the PC(O) and PC(P) review is
+  built in. Phospholipid Method Package: every label checked; PS(42:10), PI(34:0) and PS(38:1) are called not detected.
+- The molecule table and results workbook say when one peak is counted in two rows.
+- Fixed: standards that were not spiked are left out of the SERRF and MetaboAnalyst files again. Files made with 0.7.10
+  or earlier may hold them: make them again.
+- Open previous results offers Update guides once. Both editions; the Researcher edition also gets everything since 0.7.6.
+
+## 0.7.10 (22 Dec 2026)
+
+- Security fix: the app answers only its own page. A web page open in your browser, or a shared results folder you
+  have not trusted, can no longer change the app's settings or start a program through it.
+- Desktop app security update (Electron 44.13.3). Full (technician) edition only for now.
+
+## 0.7.9 (15 Dec 2026)
+
+- Update guides moves a held target onto the molecule's own RT when the other study injections agree on it (e.g.
+  PC(O-16:0/20:3) NHS samples 10.07 to 10.30); other moves stay held and flagged "check guides".
+- Isotope labels sit where their parent tops, not on the target's top. Integration notes for PC(40:4)_(ab), PC(40:5)_(ab),
+  PC(40:7)_(abc), PC(40:8) and PC(O-16:0/16:0).
+- Peak viewer: a button beside a label that names another list molecule jumps to it, with Back on the large chart;
+  "all links" opens Help > Compound references.
+- Help: fixed-height window; compound references one row per lipid with sortable columns. Check setup's version
+  warning fixed; faster install. Full (technician) edition only for now.
+
+## 0.7.8 (14 Dec 2026)
+
+- Peak viewer labels: each isotope, isomer and isobar label sits where that lipid sits in the injection shown; an
+  isotope name stays on a top only where its parent's own top is close by and tall enough. The target line runs down
+  through every integrated top, and lettered tops carry their isomer names.
+- Guides: an edge stopping partway down a peak, close above the valley before the next peak, now runs on to that valley.
+  New integration notes for several PCs (e.g. PC(39:5)_(ab), PC(39:6)_(ab), PC(O-18:0/22:6) / PC(P-18:0/22:5)).
+- Update guides flags "check guides" instead of moving a target onto another peak; the large chart's border shows the
+  S/N of the injection shown; a grey "blank height ≥ peak" chip (information only); molecule list in natural name order.
+- Installer pages in the update window's look. Full (technician) edition only for now.
+
+## 0.7.7 (11 Dec 2026)
+
+- Open previous results: the chart's Look up links now show on older runs too (refreshed with the layout).
+- Peak viewer: an (ab) / (abc) form that sits as a shoulder with no top of its own gets a shoulder mark and its letter
+  (e.g. PC(18:1_22:6)_(ab)). Guides and calls are unchanged; older runs get the marks through Update guides.
+- Full (technician) edition only for now; the Researcher edition follows after review.
 
 ## 0.7.6 (10 Dec 2026)
 
