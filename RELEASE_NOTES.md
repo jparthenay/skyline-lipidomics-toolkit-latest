@@ -3,6 +3,201 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `docs/changelog/` hold the full detail.
 
+## 0.7.35 (24 Dec 2026)
+
+- For both editions. Full also gets everything since 0.7.16, and Researcher everything since 0.7.12. The points below are the main changes.
+- Peak viewer: Undo last takes back your last change, and No peak says there's nothing to integrate, in one injection or in every one you tick.
+- Peak viewer: the counts of detected, variable, not detected and weak molecules follow your adjusted integrations.
+- Results: a pooled QC with no peak is left out of a molecule's %CV. Before, it counted as 0. The Found in QCs column says how many had a peak.
+- A stopped run can be opened again. If R stops by itself, the app says so and offers Restart R.
+- Every numbered step folds, and the Log is saved after every run.
+- Full: SST runs make their report again. They stopped with an error from 0.7.5 to 0.7.19.
+- Researcher: Help, the Tutorial and the tasks no longer send you to parts only Full has.
+- Runs made with 0.7.12 or earlier offer Update guides once.
+
+## 0.7.34 (24 Dec 2026)
+
+- In the peak viewer, Undo last takes back your last change to an integration, with the copies sync made. It works after Reset integration too.
+- No peak says there's nothing to integrate in an injection. It's exported as #N/A.
+- Peak seen in now follows all your adjusted integrations. Before, it missed those kept from an earlier session until you changed that molecule again, and it didn't go back after Reset integration.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.33 (24 Dec 2026)
+
+- The general peak picking rules are now shared with the GC app. Lipid peaks and guides are the same as before, and earlier runs aren't offered Update guides.
+- The update window shows release numbers without the ## in front.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.32 (24 Dec 2026)
+
+- The peak viewer's page is now shared with the GC app. For lipid runs it looks and works as before.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.31 (24 Dec 2026)
+
+- The peak viewer opens data that has only the basics (names, transitions, traces, peaks), so other methods and the GC app can use it later. For lipid runs it looks and works as before.
+- The update window shows only what's new since the installed release.
+- If R stops, that window's title says so. It used to say "Starting".
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.30 (24 Dec 2026)
+
+- The Method drop-down and the cards under it are now shared with the GC app. They look and work as before.
+- The installer is about 8 MB smaller, because it no longer carries files Python makes by itself.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.29 (24 Dec 2026)
+
+- If you choose Restart and update during a run, the update window comes back once the run has ended. Before, you had to look for it yourself.
+- The app only installs an update that is newer, complete, for your edition and from its own releases. It checks before and after the download.
+- The installed program only runs its own files, and only if they're unchanged.
+- The update window, the newer-release check, the installer's pages and the R and Python build are now shared with the GC app. They look and work as before.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.28 (24 Dec 2026)
+
+- If R stops by itself while the app is open, the app says so, shows R's last lines and offers Restart R. Before, the page only turned grey. Any script still running is stopped too.
+- A window that no longer responds can be closed: after 2 seconds the app asks whether to close.
+- The desktop log stays under about 1 MB. Before, it grew without a limit.
+- The SST report states its PASS, REVIEW and FAIL limits in plain sentences. The limits are the same.
+- The start-up window, the main window and the code that starts and stops R are now shared with the GC app. They look and work as before.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.27 (24 Dec 2026)
+
+- Every numbered step in the panel folds. Steps 1 and 2 start open, and folded they show the batch folder with its number of files, and the output folder.
+- The text of the SST and phospholipid tasks, the Skyline Link tab, Before you run and Help is shorter and more direct. No choice or default changed.
+- In the SST tracker workbook, PASS is blue instead of green, as in the app. It changes the next time the app writes to the tracker.
+- If a molecule is in the Skyline document twice, the Results table shows CHECK and names it. Before, its areas were added together and nothing said so.
+- The results workbook's About sheet says which release made it, when, and with which SERRF and spiked standards.
+- The SST's rules, the results tables, SERRF on this computer and the code that runs Skyline are now shared with the GC app. Results are the same as in 0.7.26.
+- A warning shown soon after a run that went well stays on screen. It could close early.
+- The installer's page for choosing the folder is white.
+- A setting changed in the last second before you close the app is saved.
+- If a file is open in another program, the app no longer stands still for up to 20 seconds while it tries to save.
+- In the app's own file browser, the Type path button can be read in the dark themes.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.26 (24 Dec 2026)
+
+- The Tasks step folds, like Method files. It starts open and stays the way you leave it. Folded, it lists the chosen tasks in one line.
+- Update guides, and the code behind sample groups, S/N and saving files, are now shared with the GC app. Peaks, guides and results are the same as in 0.7.25, so earlier runs aren't offered an update because of this release.
+- If a results file is open in Excel, the step tries again for a few seconds, then says which file to close.
+- If updating an earlier run's guides stops half way, the run is put back as it was. If there's nothing to update them from, the app says so.
+- An injection with QC anywhere in its name, such as PMQC_01, now counts as a QC in the results tables and sample groups too, as in the peak viewer.
+- The installer's side picture fills its space, with a retention time axis under the peaks, and the page for choosing the folder is white.
+- The text in the settings panel is shorter and more direct. No choice or default changed.
+- In the app's own file browser, every folder row has the same height, and the box for typing a path has room for one.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.25 (24 Dec 2026)
+
+- Settings, Check setup, the Progress tab and the Run and Stop steps are now shared with the GC app. They look and work as before, apart from the points below.
+- In Windows High Contrast, the charts keep their own colours and background. In the Light theme their lines and numbers were almost invisible.
+- A choice changed just before the app closes is remembered. If the settings can't be saved, the app says so.
+- A task added to a finished run, such as Create new master list, shows its own progress.
+- Esc still closes Help after you follow a link in it to another Help page.
+- In the app's own file browser, the list of places no longer shows one with no name.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.24 (24 Dec 2026)
+
+- Browse buttons, Help, About and Version history are now shared with the GC app. They look and work as before, apart from the points below.
+- Version history, About and Check setup say what to do in the installed app: run the installer again. They told you to replace the app folder.
+- About lists the tools the app is built with.
+- When the folder in a box has gone, Browse opens the folder above it. It opened C:\.
+- The links under the peak viewer's large chart open Help at the right section.
+- The app's own file browser shows its Type path button in full, and gives .lcd files their own icon. It opens when Windows' dialogs are switched off.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.23 (23 Dec 2026)
+
+- Buttons, tables, notes and pop-ups are now shared with the GC app. They look as before, except that the circle in the cards that choose what to do sits inside the card.
+- When a pop-up closes, the keyboard goes back to the button that opened it, not to the top of the page.
+- In Windows High Contrast, what is chosen now stands out: buttons, cards, tabs, chips and the molecule on show. Progress bars show too.
+- Report: a chosen class button is easier to read in Charcoal and Dark. Earlier runs keep the page they were made with.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.22 (23 Dec 2026)
+
+- The layouts of the window, Report, SST and Skyline Link are now shared with the GC app. They look and work as before. The handle between the panes also takes the arrow keys, and Home puts it back.
+- On a narrow window, the Skyline Link results panel sits below the steps. It was above them.
+- A de-identified Log or support file keeps ordinary words like SST and lcd, even when a folder or group has that name. Names and folders are hidden as before.
+- SST: the WIS container box follows the Charcoal and Dark themes, the line by Run says Fatty Acid for a Fatty Acid SST, and a missing date no longer puts an error above the report.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.21 (23 Dec 2026)
+
+- Results: a pooled QC with no peak for a molecule is left out of its %CV, mean and SD. Before, it counted as 0, so one missed QC gave a very high %CV. The new Found in QCs column says how many had a peak, e.g. 5 of 6. The %CVs of molecules missing from some QCs change. The SERRF and MetaboAnalyst files don't.
+- A stopped run can be opened again, and says which tasks weren't finished. Before, Open previous results could show an earlier run's results after you replaced it and pressed Stop.
+- If the integrations you moved can't be saved, the app says so and keeps trying.
+- SST: a standard with no tailing factor in some injections needs review, in the report and in the tracker.
+- A downloaded update installs only when you choose Restart and update, not when you close the app.
+- Safe mode, for a results page this app didn't make, stays cut off from the app when the page is opened in a browser too. Trust this folder works as before.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.20 (23 Dec 2026)
+
+- SST runs make their peak viewer and report again. They stopped with an error in every release from 0.7.5 to 0.7.19.
+- Save a support file now hides injection names, sample groups and folders everywhere in the file: the Log, the settings and the setup check. Before, some were left in.
+- The Log shows when each step started, and a stopped run keeps what it had written. It's saved by itself after every run, in the output folder's logs.
+- SST charts: the line where a new WIS mix starts is grey, so it isn't mistaken for a limit.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.19 (23 Dec 2026)
+
+- Focus mode: a drawer stays open when the same results page is drawn again, and drawers fit a narrow window at Larger text.
+- Esc in Full screen leaves Full screen only.
+- The Tutorial's Show me leaves Focus mode first, so you can see the part it points to.
+- Focus mode and the Guidance only notice now come from the files the Skylink apps share. They look the same.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.18 (23 Dec 2026)
+
+- Apply in Skyline also asks when you removed the peak of only one transition in Skyline. Before, it put that peak back.
+- Skyline no longer asks about its audit log when it opens a document with qualifiers that the app made.
+- The note about a stopped or failed run goes away when you start the next run.
+- About and Check setup no longer say that a sound install is damaged.
+- Installer: the sidebar picture is sharp, and the line under the title is no longer cut off.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.17 (23 Dec 2026)
+
+- Apply in Skyline asks before it replaces peaks you changed in Skyline, and reports peaks that moved or are gone.
+- Large Skyline documents (phospholipid Fatty Acid) have their qualifiers unticked as Quantitative. Make earlier ones
+  again to fix them; the results tables were right.
+- The app no longer picks a part of a web-installed Skyline that can't start.
+- The Tutorial opens on the tutorial and step you left, and Next works after a restart.
+- Built and installed by hand, Full (technician) edition only.
+
+## 0.7.16 (23 Dec 2026)
+
+- Edges of fields and buttons are easier to see in every theme. Expected RT is a lighter violet in Charcoal and Dark,
+  and the noise bar, weak-signal frames and integration lines are a little darker in Light.
+- Chart lines that can sit side by side differ in style as well as colour: qualifiers solid, dashed and dotted, isotope
+  lines long dashes, likely names dash-dot.
+- The app window always fits on the screen, above the taskbar, including on a laptop.
+- The Tutorial and the colours now come from the shared Skylink files. Nothing else changes in how they work.
+- Full (technician) edition only for now.
+
+## 0.7.15 (23 Dec 2026)
+
+- Installer: the "install for" page is gone, so an update goes straight to the progress bar. The line above the version
+  text shows.
+- The Method drop-down is taller, so its text is no longer cut off.
+- Full (technician) edition only for now. The Researcher edition gets these changes in the next content release.
+
+## 0.7.14 (23 Dec 2026)
+
+- The app is now called Skylink: LC/MS, with a new sub-title and a line in About saying it is independent of Shimadzu and
+  the Skyline team. Settings, folders and updates are unchanged; shortcuts are renamed.
+- New icon: two peaks joined by a bridge, lettered LC/MS, in dark blue for Full and light blue for Researcher. The
+  installer pages and the start-up and update windows use it.
+- The app window reopens where you left it, on the same screen, and no longer hangs on "Opening the window". Restart R
+  no longer shows the window before it is ready.
+- Full (technician) edition only for now. The Researcher edition gets these changes in the next content release.
+- There is no 0.7.13: its build stopped before anything was published.
+
 ## 0.7.12 (22 Dec 2026)
 
 - The app's text is rewritten in plainer sentences: tabs, messages, Help, guides and integration notes. The steps, limits
