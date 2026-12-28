@@ -3,6 +3,13 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `docs/changelog/` hold the full detail.
 
+## 0.7.37 (28 Dec 2026)
+
+- New run: while results are open, the + at the top of the icons on the left opens the full setup page again, with your choices still filled in. Back to results returns to them.
+- Apply in Skyline: a very narrow integration is sent slightly wider, so Skyline no longer drops its peak.
+- Very large batches (about 200 files or more) go into Skyline in parts.
+- The page no longer moves to the left when a pop-up opens.
+
 ## 0.7.36 (28 Dec 2026)
 
 - A new look for the whole app: a dark blue bar at the top, a setup page that says what's ready and what's missing, and a setup that folds to icons after a run.
