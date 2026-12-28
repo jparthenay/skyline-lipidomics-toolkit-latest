@@ -3,6 +3,19 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `docs/changelog/` hold the full detail.
 
+## 0.7.36 (28 Dec 2026)
+
+- A new look for the whole app: a dark blue bar at the top, a setup page that says what's ready and what's missing, and a setup that folds to icons after a run.
+- Report: the molecule list is on the left and the charts are on the right. The counts above the list are filters. Charts, flags and peak rules are the same.
+- Results: starts with how the run went, then one line for each task with its files.
+- Skyline Link: four numbered steps in the order you do them.
+- Apply in Skyline: when a boundary isn't taken, the notice names the molecule and injection and says why.
+- An SST no longer shows the Guidance only notice.
+- Help: about half as long, sorted by task, with labelled drawings.
+- Focus mode is gone, because the new Report has the same room.
+- Updating Full no longer closes an open Researcher app. The first update to this release still can.
+- For both editions. A copy of 0.7.36 that was installed by hand doesn't look for updates, so install this one over it once.
+
 ## 0.7.35 (24 Dec 2026)
 
 - For both editions. Full also gets everything since 0.7.16, and Researcher everything since 0.7.12. The points below are the main changes.
