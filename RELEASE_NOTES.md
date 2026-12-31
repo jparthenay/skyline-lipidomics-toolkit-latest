@@ -3,6 +3,15 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `docs/changelog/` hold the full detail.
 
+## 0.7.39 (31 Dec 2026)
+
+- Runs with Transition list ticked are much faster, and the bar shows how far that task is. Results are the same as before.
+- Larger text sizes: Help and About no longer sit behind the Windows buttons, and Help fits a narrow window with its Close button.
+- The cards on the Results tab match, and borders in Light are easier to see. In a narrow window the reference chart is above the large chart.
+- After Stop, the Results tab says the run was stopped and which tasks weren't finished.
+- With the Updates box in Settings unticked, the app no longer looks for a newer release by itself. Check for updates in About still does.
+- On the charts, the small arrow that opens another molecule no longer covers the end of its name.
+
 ## 0.7.38 (31 Dec 2026)
 
 - The Windows buttons are in the dark blue top bar, so the pale bar above it is gone. Drag the top bar to move the window. The app's mark at its left end opens the App menu, which Alt used to show. The update window, the installer and the start-up window match.
