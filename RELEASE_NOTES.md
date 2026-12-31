@@ -3,6 +3,16 @@
 What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
 links here. The app's About > Version history and `docs/changelog/` hold the full detail.
 
+## 0.7.38 (31 Dec 2026)
+
+- The Windows buttons are in the dark blue top bar, so the pale bar above it is gone. Drag the top bar to move the window. The app's mark at its left end opens the App menu, which Alt used to show. The update window, the installer and the start-up window match.
+- Peak names on the charts say "tentative" or "candidate" instead of likely or possibly. Tentative means the mass and the RT both fit. Candidate means the mass fits, but the RT evidence is weak or missing. Earlier results show the new words too, and Suspected in Compound references is now Tentative.
+- Drawing an integration takes Shift and the left mouse button. Ctrl no longer draws. The start and end lines both show while you draw.
+- The reference beside the large chart has larger words. Show larger puts it above the chart at full width.
+- A label on a chart, its lines and its marker always have the same colour.
+- There are fewer special peak rules. An isotope's name now depends on how many carbons the lighter lipid has, and a standard that wasn't spiked in is never counted.
+- Earlier runs offer Update guides, which applies the new peak rules. It's faster, a large batch has up to an hour to finish, and a ring shows how far it is. The Skyline steps show the same ring, and the run's bar has its percentage.
+
 ## 0.7.37 (28 Dec 2026)
 
 - New run: while results are open, the + at the top of the icons on the left opens the full setup page again, with your choices still filled in. Back to results returns to them.
