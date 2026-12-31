@@ -1,7 +1,13 @@
 # Release notes
 
-What each release changes, in a few lines, newest first. The desktop app's update window shows the newest entry and
-links here. The app's About > Version history and `docs/changelog/` hold the full detail.
+What each release changes, in a few lines, newest first. The app shows the latest ones in About > Version history, with a list of
+what to redo after updating. The releases before 0.6.0 came before the desktop app.
+
+## 0.7.40 (31 Dec 2026)
+
+- About opens much faster. It reads the scripts' versions from their files now.
+- About is wider and fits the window at every text size. Its title and Close stay in place, and only the middle scrolls. Version history works the same way.
+- Version history shows this release and the four before it. All releases opens the full release notes in your browser, and After updating lists the releases that ask you to redo something with older results.
 
 ## 0.7.39 (31 Dec 2026)
 
@@ -451,3 +457,85 @@ links here. The app's About > Version history and `docs/changelog/` hold the ful
   place, then SERRF and the MetaboAnalyst file.
 - Results as Excel tables with an About sheet; the SERRF input and the MetaboAnalyst file stay .csv.
 - First desktop app (Windows): its own R and Python, installed without administrator rights.
+
+## 0.5.2 (31 Oct 2026)
+
+- Researcher package: Skyline Data Import is open again (the batch's curated transition list, Skyline document and peak viewer from the .lcd files), Review as before; System suitability and the technician's fields (method recommendations, new or other master list, tables to share, researcher data package, phospholipid Fatty Acid method) are shown greyed out, marked Technician only, and never run.
+- Help: Technical notes, a page of its own opened from Help (Reference) and from Flags: every limit and threshold the app uses, its value and where it comes from (a published reference, a lab call, the test batch or the instrument), with the references.
+- Help: a new How-to group after Start here, with step-by-step guides for common jobs: run a new batch from start to finish, set up Python, the scripts and the Skyline link, handle batch RT drift, read the flags and the peak viewer, adjust integrations in the peak viewer and apply them in Skyline, build the batch's Skyline document from a template, export the peak report, make the results table (SERRF, then MetaboAnalyst), open previous results, update the template list, and share tables and send the researcher data package, in the order of the workflow. The researcher package shows the ones that apply to it.
+- Trace profiles (the pooled trace in the shared tables) are scaled to the tallest point inside each molecule's RT window, so a taller neighbour just outside no longer squashes a small target.
+- Open previous results and every Browse... button open the Windows dialog from the moment the page shows (a click straight after the app opened could get the app's own browser).
+- A rerun into a folder that OneDrive is syncing, or that was copied with read-only files, no longer stops the peak viewer with Access is denied; the peak viewer's saved guide adjustments are kept on a rerun.
+- Peak viewer: blanks are integrated where the samples and QCs are, not on a blank's own peak; AC(12:1) takes its ~1.4 peak with the following shoulder (integration notes).
+- Peak viewer: S/N (RMS) of each target peak, per injection on the large chart and as the median in the table and its CSV (none where the baseline is cut to zero); a static header above the charts with the molecule and an S/N threshold (default 10) that flags the charts at or below it. Data Import runs no longer show the Skyline pick outside window count.
+
+## 0.5.1 (30 Oct 2026)
+
+- Peak viewer: the green integration guide, placed by the rules, has drag handles on the large chart (or arrow keys) to adjust it per injection; Reset to the rules undoes it. Adjustments are kept in the browser and one button, Export peak boundaries, writes the whole batch as a Skyline peak boundaries file (every molecule in every injection, adjusted where moved); Load reads one back.
+- Peak viewer in the Report tab: follows the app's theme. Your adjustments are kept by the app, so they survive restarting it.
+- Peak viewer: detection is now detected (every sample and pool), variable or not detected; flags are split into those to review in Skyline and those for information (grey). Every summary count filters the table, with All compounds to show them all again. On wide screens the table and charts sit side by side (J and K step through), and the large chart's labels sit above the plot.
+- App: tasks grouped under headings, Review's optional sources are folded and About lists mismatched parts at the top; accessibility fixes from a design audit.
+- Skyline Data Review: Apply in Skyline, under the Skyline document, imports that file into a copy of the document (`<document>_adjusted_<time>.sky`, the document itself unchanged), exports its peak report and chooses both. The result says how many boundaries are now in the document.
+
+## 0.5.0 (30 Oct 2026)
+
+- Skyline link: Skyline's own command line, on this PC (no AI, nothing leaves the PC).
+- New option under Transition list, Skyline document: the batch's Skyline document made from your template document, with the list and the .lcd files imported and Skyline's own picks exported.
+- Skyline Data Review: Export under the batch folder exports the peak report from the batch's saved Skyline document and uses it.
+- Check setup shows the Skyline command line found; another can be set under Display and configuration settings > Skyline.
+
+## 0.4.0 (28 Oct 2026)
+
+- Template: new Spiked column (PC_19:0_19:0, PG(17:0_17:0), TG_D5, PE_D31); the transition lists name these 'Name (ISTD)' as in the Skyline documents, and every task reads either form.
+- Trace check and Peak viewer: RTs marked confirmed in the template (RT Source) are the target, ahead of the Baker-mapped RT; a target at the same RT as a lighter lipid's isotope is labelled target+isotope; new flags isotope_peak_in_window and baker_trace_low (worded as an estimate, not a verdict on Baker's data).
+- Method recommendations: the MRM events come from the batch's .lcd file (as acquired); the Compound Table export is checked against them.
+- New task: Results table (Skyline Data Review): the peak report as one area table, the SERRF input, the pooled-QC %CV check and the MetaboAnalyst file; with SERRF's result in the batch folder, the corrected tables too.
+- New task: Researcher data package, the transition list, the peak viewer as one file, the compound guide and a README in one folder and a zip to send (Skyline Data Import; optionally with the .lcd files).
+- Tables to share: new Trace summary, each molecule's peaks and median trace shape over the batch with no intensities and no single injection, so a batch that may not leave the lab can still be reviewed.
+- Two modes at the top: Skyline Data Import (before Skyline, from the .lcd files) and Skyline Data Review (after Skyline, with the peak report). Each shows its own tasks.
+- The traces are read straight from the LabSolutions .lcd files (new first step, Read .lcd files), with saturated readings marked; in Skyline Data Review the chromatogram export is needed only when the folder lacks the .lcd file of an injection in the peak report.
+- The trace check runs from the .lcd files, with or without a peak report, and moves the expected RTs by the RT calibration.
+- Transition list: windows can be fitted from the app's own picks (Import); fitted windows hold Baker's integration range; the status is CHECK only when an RT lies outside its acquisition window.
+- New task: Method recommendations, a Compound Table with acquisition windows that hold every RT window, and a changes file with margins, cycle times and points per peak.
+- Peak viewer: one target peak per trace (others drawn as 'also in the window', or as tops of a merged group), why a target is not counted, links to the Baker pages, and Baker's peaks and integration range on the large chart.
+- Tables to share: the share label defaults to the first injection's acquisition date from the .lcd files; method_changes is shared too.
+- Trace check only in Skyline Data Review, worded as the table version of the peak viewer; in Import it runs on its own for the shared tables. Method recommendations: Fixed window around each RT (default ±2 min) replaces Also narrow windows.
+- Integration notes (method folder): molecules integrated with a shoulder or as a cluster are treated as merged groups; one still to settle is flagged needs_review. Optional Range Start and Range End columns (template RTs) give an agreed integration range for a cluster: the Peak viewer's guide is that range, moved by the batch's shift. Fitted windows also hold Baker's integration range at its width on Baker's own time scale.
+- Method drop-down at the very top: Baker Lipidomics Method; Phospholipid Method Package is listed as a placeholder (nothing runs with it yet).
+- Batch folder: every file listed by name, used or not used in the chosen mode.
+- Python: only a version older than the scripts need stops a run; an untested one is a note in Check setup.
+- Renamed Skyline Lipidomics Analysis Pipeline (the folder is still batch_rt_toolkit).
+- Results: a download link on every file written, and Next steps in Skyline (what to import, how to set up the peak report and its live view, how to export it for Review). Under the steps: a peak report picker (a report saved outside the batch folder) and a template list picker (another master list, for example another lab's; Help lists the columns it needs).
+- Peak viewer: flags in plain words with icons; saturated points marked as in the GC-MS/MS toolkit; green dashed suggested integration from the rules; a Baker reference chart per molecule (Baker's own trace, with the Baker traces method file); an All compounds panel; a blank mark beside Peak seen in when the blanks reach 80% (amber) or 100% (red) of the peak; a download link for the batch list.
+- Two files to send on: this batch's peak viewer as one .html file (injection names kept), and the method's compound guide (.html, no batch data: every compound, its RT, how to integrate it, its Baker charts).
+- Suggested integration: edges at 2% of the peak over the baseline; grouped molecules take only the tops joined to the target inside Baker's integration range.
+- Notes for Skyline (under Transition list): each molecule's flags written into the list's Molecule Note column, so Skyline shows them.
+- Peak viewer: a peak counts against the blanks by its height over the baseline (so drift onto a higher blank baseline no longer drops it); new flag rt_drift when the target is 0.1 min or more off its batch median in 2 or more injections.
+- Results and Report say what each file is for, with the file name in small type; the transition list to import into Skyline is named as such.
+- Skyline Data Review shows only its own tasks: RT calibration runs by itself with Peak viewer or Trace check, and the transition list is made in Import.
+- Python 3.9 to 3.14 tested (full Import and Review runs give identical outputs).
+- Skyline Data Review: a chromatogram export picker under the batch folder (files saved elsewhere; used instead of the .lcd files). Download links always give the file of the latest run, never the browser's saved copy.
+- Create new master list (under Method files, or from the New master list recommended note when, for most molecules, a batch's shift is larger than half their RT window): a new template version on the batch's RTs, with the batch reference, RT calibrants, isotope pairs and in-house RT table to match, for a new column, gradient or instrument.
+- Open previous results (beside Run): the Results, Report and Next steps of an earlier run, read back from its output folder; summary.csv now records the mode.
+- Researcher package: a separate zip in which Skyline Data Import is locked; researchers check their own batch with Skyline Data Review (batch check, RT calibration, peak viewer, trace check).
+- After updating: Peak viewer counts from 0.3.0 could count a small peak beside the real one: run the peak viewer again to compare batches.
+
+## 0.3.0 (27 Oct 2026)
+
+- The method folder holds the template list (`LIPIDS_Template_V02-02-04`) instead of the released list; every task builds its Skyline list from it.
+- New task: Transition list for this batch, from the template: RTs shifted by the RT calibration (or the anchors) and windows fitted to the batch, with a check file that flags large window changes and RTs or windows outside the acquisition window.
+- New task: Tables to share, per-molecule tables with no injection, sample or folder names, in fixed layouts, after a search for those names.
+- New Report tab: the peak viewer page with a batch summary on top (counts, RT alignment, window changes).
+- RT calibration and Batch check no longer write shifted lists; the Transition list task does.
+- About lists every method script's version (held in the manifest).
+- After updating: Shifted lists from 0.2.0 kept the template's windows; build the list again to fit them to the batch.
+
+## 0.2.0 (27 Oct 2026)
+
+- New task: Peak viewer, a page with every molecule's trace in every injection at the aligned expected RT, marking peaks seen, isomers, isotopes, saturation and Skyline's picks.
+- Results: Open the peak viewer button.
+
+## 0.1.0 (27 Oct 2026)
+
+- First release: batch check (with a batch-shifted transition list), RT calibration, trace check and acquisition method on one batch folder of Skyline exports.
+- Made from the Shiny app foundation (GC-MS/MS toolkit app 7.7.2).
