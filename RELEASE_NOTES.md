@@ -3,6 +3,19 @@
 What each release changes, in a few lines, newest first. The app shows the latest ones in About > Version history, with a list of
 what to redo after updating. The releases before 0.6.0 came before the desktop app.
 
+## 0.7.41 (1 Jan 2027)
+
+- Reloading or closing the page during a run or a long step, such as Apply in Skyline or Update guides, now asks first. If the page goes anyway, the run or step stops. For a run or a Skyline step, the Log is saved, and the app says so when the page is loaded again.
+- Sums such as PC(38:4)_(abc) and PE(38:5)_(ab) now cover their whole cluster, with the same range in every injection. Before, some injections held only one of the tops, so their areas couldn't be compared. 54 sums change.
+- A molecule with an agreed range is now counted on the peak inside its range, not on a taller one beside it. With no peak inside, it isn't counted.
+- After you move an integration, its S/N uses the noise of that trace. Before, it could be wrong beside a taller peak.
+- In a narrow window, Tutorial, Help and About no longer run under the Windows buttons after a run. The batch's name is shown in full where there's room.
+- Notices no longer cover the Close button of Help in a narrow window.
+- If an update fails to download after you press Hide, the update window comes back and says so. Try again downloads it again.
+- When the app finds a newer release while it's open, the label next to About shows it too.
+- The tick box under Updates in Settings is now called Look for newer releases automatically.
+- At larger text sizes, closing Version history no longer leaves an empty strip at the right edge.
+
 ## 0.7.40 (31 Dec 2026)
 
 - About opens much faster. It reads the scripts' versions from their files now.
